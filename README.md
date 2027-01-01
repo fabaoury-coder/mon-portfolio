@@ -1,28 +1,29 @@
-# Amadou Oury Bah — Data Science Portfolio
+# Amadou Oury Bah – Data-Science-Portfolio
 
-Welcome! I am a mathematician and aspiring **Data Scientist** based in Dortmund, Germany. I am interested in turning data into useful decisions through analysis, machine learning and reliable software.
+Willkommen! Ich bin Mathematiker und angehender **Data Scientist** aus Dortmund. Ich interessiere mich dafür, Datenanalyse und Machine Learning einzusetzen, um praktische Fragestellungen zu bearbeiten.
 
-## Focus areas
-- Data analysis and visualization
-- Predictive modelling and machine learning
-- Model evaluation and experiment tracking
-- APIs and deployment foundations
+## Schwerpunkte
+- Datenanalyse und Datenvisualisierung
+- Prognosemodelle und Machine Learning
+- Modellbewertung und Experiment-Tracking
+- Grundlagen für APIs und das Bereitstellen von Anwendungen
 
-## Technologies
-Python · Pandas · NumPy · SQL · Scikit-learn · Power BI · FastAPI · Streamlit · MLflow · Azure · Docker · Git
+## Technologien und Lernbereiche
+Python · Pandas · NumPy · SQL · Scikit-learn · FastAPI · Streamlit · MLflow · Azure · Docker · Git
 
-## Featured work
+## Ausgewähltes Projekt
 
-### German Credit Risk — in progress
-A machine-learning classification project focused on credit-risk prediction, data preparation and model evaluation.
-[Explore the repository](https://github.com/fabaoury-coder/machine-learning)
+### German Credit Risk – in Arbeit
+Ein Machine-Learning-Klassifikationsprojekt zur Vorhersage von Kreditrisiken. Dazu gehören Datenaufbereitung und die Bewertung der Modellleistung.
 
-## Portfolio website
-The source code for my personal portfolio is in this repository. It is built with responsive HTML and CSS and can be published using GitHub Pages.
+[Repository ansehen](https://github.com/fabaoury-coder/machine-learning)
 
-## Contact
+## Portfolio-Website
+Der Quellcode meiner persönlichen Portfolio-Website befindet sich in diesem Repository. Die Website basiert auf responsivem HTML und CSS und kann mit GitHub Pages veröffentlicht werden.
+
+## Kontakt
 - GitHub: [@fabaoury-coder](https://github.com/fabaoury-coder)
-- Email: [fabaoury@gmail.com](mailto:fabaoury@gmail.com)
-- Location: Dortmund, Germany
+- E-Mail: [fabaoury@gmail.com](mailto:fabaoury@gmail.com)
+- Standort: Dortmund, Deutschland
 
-*This portfolio is a work in progress. Project descriptions distinguish completed work from current learning projects.*
+*Dieses Portfolio wird laufend erweitert. Laufende Lernprojekte sind ausdrücklich als solche gekennzeichnet.*
