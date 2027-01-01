@@ -12,15 +12,15 @@
     a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1080px,92%);margin:auto}
     header{position:sticky;top:0;z-index:5;background:#0b1220eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
     nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}.brand{font-weight:800;letter-spacing:.3px;color:var(--text)}.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.94rem}
-    .hero{padding:94px 0 70px;display:grid;grid-template-columns:1.35fr .65fr;gap:42px;align-items:center}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    .hero{padding:94px 0 70px;display:block;max-width:850px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
     h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.05;letter-spacing:-2px;margin:14px 0 20px}.lead{font-size:1.2rem;color:var(--muted);max-width:680px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700}.primary{background:#1769aa;color:white;border-color:#1769aa}.visual{border:1px solid var(--line);background:linear-gradient(145deg,#142a45,#0f1929);border-radius:24px;padding:28px;box-shadow:0 24px 70px #0005}.orb{height:220px;border-radius:18px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1e6ba2,#12233a 65%);font-size:5rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700}.primary{background:#1769aa;color:white;border-color:#1769aa}
     section{padding:52px 0;border-top:1px solid var(--line)}h2{font-size:1.9rem;margin:0 0 22px;letter-spacing:-.5px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .card{background:linear-gradient(160deg,#121f32,#0e1726);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:0 0 8px}.tag{display:inline-block;margin:5px 5px 0 0;padding:4px 9px;border-radius:999px;background:#183b5d;color:#bfe4ff;font-size:.8rem}
     .skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:10px 14px;border:1px solid var(--line);background:var(--panel);border-radius:10px}
     .status{font-size:.76rem;color:var(--cyan);text-transform:uppercase;letter-spacing:1px;font-weight:700}.contact{display:flex;gap:20px;flex-wrap:wrap}
     footer{padding:28px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:64px 0 46px}.visual{order:-1}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a{font-size:.85rem}}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:64px 0 46px}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a{font-size:.85rem}}
   </style>
 </head>
 <body>
@@ -32,7 +32,6 @@
       <p class="lead">Hello, I'm <strong>Amadou Oury Bah</strong>, a mathematician and aspiring Data Scientist based in Dortmund, Germany. I enjoy using Python, statistics and machine learning to solve practical problems and build reliable data products.</p>
       <div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn" href="https://github.com/fabaoury-coder">GitHub profile ↗</a></div>
     </div>
-    <div class="visual"><div class="orb">⌘</div><p style="margin:18px 0 0;font-weight:700">Curious mind. Analytical approach.</p><p class="muted" style="margin:4px 0 0">Mathematics · Python · Data-driven problem solving</p></div>
   </section>
   <section id="about"><div class="eyebrow">A little about me</div><h2>About me</h2><p class="muted" style="max-width:800px">I hold a Bachelor's degree in Applied Mathematics, with a focus on data analysis. My interests include exploratory data analysis, predictive modelling, model evaluation and the engineering practices needed to bring machine learning solutions into production. I am continuously developing my skills through hands-on projects.</p></section>
   <section id="skills"><div class="eyebrow">My toolbox</div><h2>Skills & technologies</h2><div class="skills">
